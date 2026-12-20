@@ -15,3 +15,5 @@ BOM
 1x 4017 $1.22 (CD74HC4017EE4)
 1x 0.01uf capacitor $1.49 (C320C104K5R5TA)
 1x 1uf capacitor $0.15 (C0603C105K4RACTU)
+
+PCB=$4 est jlcpcb
